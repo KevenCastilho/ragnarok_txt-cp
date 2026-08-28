@@ -1,0 +1,161 @@
+$top_70min	7
+$MCAngelus	2
+$ET_AshID	6000
+$MCWhisper	2
+$ET_GM	60
+$top_80min	8
+$top_ptmin	10
+$MCImpositio	2
+$agit_hora_start	-1
+$agit_hora_end	-1
+$agit_hora_start_se	-1
+$agit_hora_end_se	-1
+$MCKyrie	2
+$ttranks	999999
+$top_50min	5
+$ET_Cooldown	583200
+$ET_Timelimit	14400
+$MCMagnificat	2
+$top_60min	6
+$ET_Minlevel	50
+$ET_Minparty	1
+$ninja_avail	8
+$MCGloria	2
+$MCAdrenalina	2
+$MCManejo	2
+$MCForca	2
+$MCAmplificar	2
+$MCGrito	2
+$MCProtecao	2
+$MCBloqueio	2
+$MCEscudo	2
+$MCDesejo	2
+$MCRapidez	2
+$MCLamina	2
+$MCAparar	2
+$MCDedicacao	2
+$MCAssumptio	2
+$agit_hora_start,5	-1
+$agit_hora_end,5	-1
+$MCAmplificacao	2
+$agit_hora_start_se,5	-1
+$agit_hora_end_se,5	-1
+$MCVisao	2
+$MCCaminho	2
+$MCGolpe	2
+$MCImpulso	2
+$MCInstinto	2
+$MCPresciencia	2
+$agit_hora_start,3	-1
+$MCAdrenalinaC	2
+$agit_hora_end,3	-1
+$agit_hora_start_se,3	-1
+$agit_hora_end_se,3	-1
+$MCRCUM	2
+$MCPreservar	2
+$MCLancasD	2
+$MCForcaV	2
+$MCSubmissao	2
+$MCRefletir	2
+$MCRetardarV	2
+$agit_hora_start,1	-1
+$agit_hora_end,1	-1
+$agit_hora_start_se,1	-1
+$agit_hora_end_se,1	-1
+$MCIncASPD	2
+$MCIncAtk	2
+$MCIncAtkM	2
+$MCRevestirArm	2
+$MCRevestirEsc	2
+$MCRevestirRop	2
+$MCRevestirCap	2
+$MCKaizel	2
+$MCIncAllStatus	2
+$MCIncHit	2
+$MCIncFlee	2
+$MCIncHp	2
+$MCIncSp	2
+$MCIncDef	2
+$MCEske	2
+$MCEska	2
+$agit_hora_start,6	16
+$MCResistenciaF	2
+$agit_hora_end,6	18
+$agit_hora_start_se,6	-1
+$agit_hora_end_se,6	-1
+$MCPanico	2
+$MCAlmentarP	2
+$MCAuraN	2
+$MCIncEXP	2
+$MCIncItem	2
+$MCSeguroV	2
+$MCIncCri	2
+$agit_hora_start,4	21
+$agit_hora_end,4	23
+$agit_hora_start_se,4	-1
+$agit_hora_end_se,4	-1
+$MCIncCast	2
+$MCPocaoVento	2
+$MCCura	2
+$MCLvlVIP	10
+$agit_hora_start,2	21
+$agit_hora_end,2	23
+$agit_hora_start_se,2	-1
+$agit_hora_end_se,2	-1
+$MCBencao	2
+$MCAgilidade	2
+$MCVigor	2
+$MCRCDM	2
+$MCConcentracao	2
+$ttnames$,11	Senorita Sylvia
+$guildmanager2$,11	Payon - Palácio do Lago Sagrado
+$guildmanager2$,20	Schwaltzvalt - Himinn
+$ttnames$	Breezy Havana
+$guildmanager2$	Al De Baran - Sirius
+$timezonestring$	^FF0000GMT -3^000000
+$week_days$	Domingo
+$guildmanager2$,29	Araunafeltz - Bandis
+$ttnames$,9	Breezy Havana
+$guildmanager2$,9	Geffen - Arima
+$guildmanager2$,18	Prontera - Skoegul
+$guildmanager2$,27	Araunafeltz - Horn
+$ttnames$,7	Breezy Havana
+$guildmanager2$,7	Geffen - Ruaden
+$guildmanager2$,16	Prontera - Hrist
+$guildmanager2$,25	Araunafeltz - Mardol
+$ttnames$,5	Kafra Jasmine
+$guildmanager2$,5	Geffen - Arsulf
+$week_days$,5	Sexta
+$guildmanager2$,14	Payon - Palácio da Colina
+$guildmanager2$,23	Schwaltzvalt - Hljod
+$ttnames$,3	Antonio
+$guildmanager2$,3	Al De Baran - Rigel
+$week_days$,3	Quarta
+$ttnames$,12	Joo Jahk
+$guildmanager2$,12	Payon - Palácio da Sombra
+$guildmanager2$,21	Schwaltzvalt - Andlangr
+$ttnames$,1	RS125
+$guildmanager2$,1	Al De Baran - Astrum
+$week_days$,1	Segunda
+$ttnames$,10	Nari
+$guildmanager2$,10	Payon - Palácio do Sol
+$guildmanager2$,19	Prontera - Gondul
+$guildmanager2$,28	Araunafeltz - Gefn
+$ttnames$,8	RS125
+$guildmanager2$,8	Geffen - Saffran
+$guildmanager2$,17	Prontera - Brynhildr
+$guildmanager2$,26	Araunafeltz - Cyr
+$ttnames$,6	Chris
+$guildmanager2$,6	Geffen - Trapesac
+$week_days$,6	Sábado
+$guildmanager2$,15	Prontera - Kriemhild
+$guildmanager2$,24	Schwaltzvalt - Skidbladnir
+$ttnames$,4	Aragham
+$guildmanager2$,4	Al De Baran - Acrux
+$week_days$,4	Quinta
+$ttnames$,13	RS125
+$guildmanager2$,13	Payon - Palácio Escarlate
+$guildmanager2$,22	Schwaltzvalt - Viblainn
+$ttnames$,2	Hollgrehenn
+$guildmanager2$,2	Al De Baran - Canopus
+$week_days$,2	Terça
